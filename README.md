@@ -1,4 +1,4 @@
-## 👋 Olá, sou [Pedro Henrique]!
+## 👋 Olá, sou Pedro Henrique!
 
 🎓 Atualmente, estou cursando o ensino técnico em informática, onde estou aprimorando minhas habilidades e conhecimentos nesse fascinante mundo da tecnologia.
 
